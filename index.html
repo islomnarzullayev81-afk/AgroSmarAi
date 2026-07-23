@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgroSmart AI - O'simlik kasalliklarini aniqlash</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fa-solid fa-leaf text-primary"></i>
+                <span>AgroSmart AI</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Asosiy</a></li>
+                <li><a href="#how-it-works">Qanday ishlaydi</a></li>
+                <li><a href="#scanner">AI Skaner</a></li>
+                <li><a href="#impact">Foyda</a></li>
+                <li><a href="#contact">Aloqa</a></li>
+            </ul>
+            <div class="lang-selector">
+                <button class="lang-btn active">UZ</button>
+                <button class="lang-btn">EN</button>
+            </div>
+            <div class="menu-toggle">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="home" class="hero">
+        <div class="hero-content">
+            <div class="hero-text-content">
+                <div class="badge">🚀 AgroStartap Demo Day 2026</div>
+                <h1 class="headline">O'simlik kasalliklarini AI yordamida <span class="highlight">3 soniyada</span> aniqlang</h1>
+                <p class="subtitle">Fermerlar va issiqxona egalari uchun innovatsion yechim. Hosilni saqlab qoling va dori xarajatlarini kamaytiring.</p>
+                <div class="hero-actions">
+                    <a href="#scanner" class="btn btn-primary"><i class="fa-solid fa-camera"></i> Tashxis qo'yishni boshlash</a>
+                    <a href="#how-it-works" class="btn btn-secondary"><i class="fa-solid fa-play"></i> Video namuna</a>
+                </div>
+                <div class="hero-metrics">
+                    <div class="metric">
+                        <h3>98%</h3>
+                        <p>Aniqlik darajasi</p>
+                    </div>
+                    <div class="metric">
+                        <h3>50k+</h3>
+                        <p>Skan qilingan</p>
+                    </div>
+                    <div class="metric">
+                        <h3>15+</h3>
+                        <p>Ekin turlari</p>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image-wrapper">
+                <div class="hero-visual">
+                    <div class="scan-frame">
+                        <img src="https://images.unsplash.com/photo-1592982537447-7440770cbfc9?q=80&w=800&auto=format&fit=crop" alt="Healthy Leaf" id="hero-leaf">
+                        <div class="laser"></div>
+                    </div>
+                    <div class="floating-card top-right">
+                        <i class="fa-solid fa-check-circle"></i> Sog'lom barg tahlili: 99%
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Features / How It Works -->
+    <section id="how-it-works" class="how-it-works">
+        <div class="section-header">
+            <h2>Qanday ishlaydi?</h2>
+            <p>Uchta oson qadamda ekinlaringizni asrang</p>
+        </div>
+        <div class="steps-grid">
+            <div class="step-card">
+                <div class="step-icon"><i class="fa-solid fa-mobile-screen-button"></i></div>
+                <h3>1. Rasmga oling</h3>
+                <p>Kasallangan yoki gumon qilingan o'simlik bargini smartfoningizda rasmga tushiring yoki tizimga yuklang.</p>
+            </div>
+            <div class="step-card">
+                <div class="step-icon"><i class="fa-solid fa-microchip"></i></div>
+                <h3>2. AI Tahlili</h3>
+                <p>Sun'iy intellekt neyron tarmoqlari yordamida rasmni soniyalar ichida tahlil qilib, kasallikni aniqlaydi.</p>
+            </div>
+            <div class="step-card">
+                <div class="step-icon"><i class="fa-solid fa-prescription-bottle-medical"></i></div>
+                <h3>3. Davolash va Tavsiya</h3>
+                <p>Tashxis natijasi asosida samarali kimyoviy va biologik davolash choralarini qabul qiling.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- AI Scanner Section -->
+    <section id="scanner" class="scanner-section">
+        <div class="section-header">
+            <h2>AI Skaner - Sinab ko'ring</h2>
+            <p>Rasmni yuklang yoki namunalardan birini tanlang</p>
+        </div>
+        
+        <div class="scanner-container">
+            <!-- Left: Upload & Samples -->
+            <div class="scanner-input">
+                <div class="upload-area" id="drop-zone">
+                    <input type="file" id="file-input" hidden accept="image/*">
+                    <i class="fa-solid fa-cloud-arrow-up upload-icon"></i>
+                    <h3>Rasmni bu yerga tashlang</h3>
+                    <p>yoki faylni tanlash uchun bosing</p>
+                    <button class="btn btn-outline" id="browse-btn">Fayl tanlash</button>
+                </div>
+                
+                <div class="samples">
+                    <p>Namuna rasmlar (Tezkor demo uchun):</p>
+                    <div class="sample-buttons">
+                        <button class="sample-btn" data-type="healthy" data-img="https://images.unsplash.com/photo-1592982537447-7440770cbfc9?w=400">Sog'lom pomidor</button>
+                        <button class="sample-btn" data-type="alternaria" data-img="https://t4.ftcdn.net/jpg/04/47/33/93/360_F_447339304_vWwT9Eisj7269L1vPABoQjA9W1z31Y2g.jpg">Alternarioz</button>
+                        <button class="sample-btn" data-type="mildew" data-img="https://upload.wikimedia.org/wikipedia/commons/2/29/Powdery_mildew_on_cucumber_leaf.jpg">Un-shudring</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right: Results & Analysis -->
+            <div class="scanner-results">
+                <div class="scan-display" id="scan-display">
+                    <!-- Placeholder -->
+                    <div class="placeholder-state" id="placeholder-state">
+                        <i class="fa-solid fa-image"></i>
+                        <p>Natija bu yerda ko'rinadi</p>
+                    </div>
+                    
+                    <!-- Image Preview -->
+                    <div class="preview-container hidden" id="preview-container">
+                        <img id="preview-image" src="" alt="Preview">
+                        <div class="scan-overlay hidden" id="scan-overlay">
+                            <div class="scan-line"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Result Card -->
+                <div class="result-card hidden" id="result-card">
+                    <div class="result-header">
+                        <h3 id="disease-name">Tahlil qilinmoqda...</h3>
+                        <span class="risk-badge" id="risk-badge">...</span>
+                    </div>
+                    
+                    <div class="confidence-bar">
+                        <div class="bar-header">
+                            <span>Aniqlik darajasi</span>
+                            <span id="confidence-value">0%</span>
+                        </div>
+                        <div class="progress-bg">
+                            <div class="progress-fill" id="confidence-fill" style="width: 0%"></div>
+                        </div>
+                    </div>
+
+                    <div class="treatment-section" id="treatment-section">
+                        <h4>Tavsiya etilgan davolash:</h4>
+                        <div class="treatment-options">
+                            <div class="treatment-card organic">
+                                <h5><i class="fa-solid fa-leaf"></i> Biologik</h5>
+                                <p id="organic-text">Tavsiya yuklanmoqda...</p>
+                            </div>
+                            <div class="treatment-card chemical">
+                                <h5><i class="fa-solid fa-flask"></i> Kimyoviy</h5>
+                                <p id="chemical-text">Tavsiya yuklanmoqda...</p>
+                            </div>
+                        </div>
+                        <a href="#" class="btn btn-primary full-width mt-15"><i class="fa-solid fa-cart-shopping"></i> Dori vositalarini xarid qilish</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Business Model / Impact -->
+    <section id="impact" class="impact-section">
+        <div class="section-header">
+            <h2>Nima uchun AgroSmart AI?</h2>
+            <p>Qishloq xo'jaligiga iqtisodiy va ekologik foydamiz</p>
+        </div>
+        <div class="impact-grid">
+            <div class="impact-card">
+                <div class="impact-icon green"><i class="fa-solid fa-arrow-trend-up"></i></div>
+                <div class="impact-content">
+                    <h3>+35% Hosildorlik</h3>
+                    <p>Kasalliklarni erta aniqlash orqali ekinlar nobud bo'lishining oldi olinadi va umumiy hosil miqdori saqlab qolinadi.</p>
+                </div>
+            </div>
+            <div class="impact-card">
+                <div class="impact-icon blue"><i class="fa-solid fa-money-bill-wave"></i></div>
+                <div class="impact-content">
+                    <h3>20% Xarajatlarni qisqartirish</h3>
+                    <p>Noto'g'ri kimyoviy vositalardan foydalanishni to'xtatish orqali dori vositalariga ketadigan xarajatlarni tejang.</p>
+                </div>
+            </div>
+            <div class="impact-card">
+                <div class="impact-icon teal"><i class="fa-solid fa-earth-asia"></i></div>
+                <div class="impact-content">
+                    <h3>Ekologik xavfsizlik</h3>
+                    <p>Faqat zarur miqdordagi va to'g'ri pestitsidlardan foydalanish orqali tuproq va suvni ifloslanishdan saqlash.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <div class="logo">
+                    <i class="fa-solid fa-leaf text-primary"></i>
+                    <span>AgroSmart AI</span>
+                </div>
+                <p>Qishloq xo'jaligini sun'iy intellekt bilan raqamlashtiramiz. Kelajak texnologiyasi endi fermerlar xizmatida.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fa-brands fa-telegram"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h4>Tezkor havolalar</h4>
+                <ul>
+                    <li><a href="#home">Bosh sahifa</a></li>
+                    <li><a href="#how-it-works">Qanday ishlaydi?</a></li>
+                    <li><a href="#scanner">Skaner</a></li>
+                    <li><a href="#">Narxlar</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h4>Aloqa</h4>
+                <p><i class="fa-solid fa-phone"></i> +998 90 123 45 67</p>
+                <p><i class="fa-solid fa-envelope"></i> info@agrosmart.ai</p>
+                <p><i class="fa-solid fa-location-dot"></i> Toshkent sh., INNO Texnopark</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 AgroSmart AI. Barcha huquqlar himoyalangan.</p>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
